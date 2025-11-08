@@ -17,10 +17,10 @@ public class CategoryController {
     @GetMapping("")
     public String CategoryHome(@RequestParam(defaultValue = "1") int page,
                                @RequestParam(defaultValue = "3") int size,
-                               @RequestParam(defaultValue = "") String searchName,
+                               @RequestParam(defaultValue = "") String searchTitle,
                                Model model){
-        List<Category>categoryList=categoryService.findAll(page, size, searchName);
-        long totalElement=categoryService.countTotalElement(searchName);
+        List<Category>categoryList=categoryService.findAll(page, size, searchTitle);
+        long totalElement=categoryService.countTotalElement(searchTitle);
         int totalPages=(int) Math.ceil((double) totalElement/(double) size);
         model.addAttribute("page",page);
         model.addAttribute("totalPages",totalPages);
@@ -67,4 +67,5 @@ public class CategoryController {
             return "error";
         }
     }
+
 }

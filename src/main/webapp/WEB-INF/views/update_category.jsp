@@ -19,6 +19,7 @@
         <div class="form-group">
             <label>ID</label>
             <f:input path="catalogId" class="form-control" readonly="true"/>
+            <%--readonly chỉ cho đọc, không cho sửa--%>
         </div>
         <div class="form-group">
             <label>Name</label>

@@ -71,6 +71,7 @@ public class CategoryRepositoryImp implements CategoryRepository{
            Category category=entityManager.find(Category.class,id);
            entityManager.remove(category);
            return true;
+
        }catch (Exception e){
            e.printStackTrace();
        }return false;

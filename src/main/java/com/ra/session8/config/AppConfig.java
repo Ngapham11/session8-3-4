@@ -96,6 +96,6 @@ public class AppConfig {
         multipartResolver.setMaxUploadSize(5*1024*1024);
         return multipartResolver;
     }
-    /*-------Cấu hình hỗ trợ tiếng việt---------*/
+
 
 }
